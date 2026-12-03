@@ -1,24 +1,5 @@
 [
   {
-    "name": "신영스팩12호",
-    "market": "코스닥",
-    "sub_start": "2026-11-24",
-    "sub_end": "2026-11-25",
-    "listing_date": "2026-12-03",
-    "band_low": 2000,
-    "band_high": 2000,
-    "final_price": 2000,
-    "inst_competition": 1275.8,
-    "lockup_ratio": 0.0,
-    "float_amount": null,
-    "existing_holder_ratio": null,
-    "broker": "신영증권",
-    "brokers": [
-      "신영증권"
-    ],
-    "no": "2357"
-  },
-  {
     "name": "엔키화이트햇",
     "market": "코스닥",
     "sub_start": "2026-12-01",
@@ -36,25 +17,6 @@
       "신영증권"
     ],
     "no": "2343"
-  },
-  {
-    "name": "우리투자스팩1호",
-    "market": "코스닥",
-    "sub_start": "2026-12-02",
-    "sub_end": "2026-12-03",
-    "listing_date": null,
-    "band_low": 2000,
-    "band_high": 2000,
-    "final_price": 2000,
-    "inst_competition": 1150.14,
-    "lockup_ratio": 0.0,
-    "float_amount": null,
-    "existing_holder_ratio": null,
-    "broker": "우리투자증권",
-    "brokers": [
-      "우리투자증권"
-    ],
-    "no": "2354"
   },
   {
     "name": "이노보테라퓨틱스",
