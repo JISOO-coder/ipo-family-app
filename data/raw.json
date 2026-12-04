@@ -19,23 +19,23 @@
     "no": "2343"
   },
   {
-    "name": "이노보테라퓨틱스",
+    "name": "우리투자스팩1호",
     "market": "코스닥",
-    "sub_start": "2026-12-07",
-    "sub_end": "2026-12-08",
-    "listing_date": null,
-    "band_low": 20000,
-    "band_high": 24000,
-    "final_price": null,
-    "inst_competition": null,
-    "lockup_ratio": null,
-    "float_amount": 864.2,
-    "existing_holder_ratio": 38.9,
-    "broker": "한국투자증권",
+    "sub_start": "2026-12-02",
+    "sub_end": "2026-12-03",
+    "listing_date": "2026-12-14",
+    "band_low": 2000,
+    "band_high": 2000,
+    "final_price": 2000,
+    "inst_competition": 1150.14,
+    "lockup_ratio": 0.0,
+    "float_amount": null,
+    "existing_holder_ratio": null,
+    "broker": "우리투자증권",
     "brokers": [
-      "한국투자증권"
+      "우리투자증권"
     ],
-    "no": "2351"
+    "no": "2354"
   },
   {
     "name": "마더스제약",
