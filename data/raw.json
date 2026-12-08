@@ -61,14 +61,14 @@
     "market": "코스닥",
     "sub_start": "2026-12-09",
     "sub_end": "2026-12-10",
-    "listing_date": null,
+    "listing_date": "2026-12-21",
     "band_low": 10000,
     "band_high": 13000,
-    "final_price": null,
-    "inst_competition": null,
-    "lockup_ratio": null,
-    "float_amount": 711.7,
-    "existing_holder_ratio": 45.2,
+    "final_price": 8000,
+    "inst_competition": 83.81,
+    "lockup_ratio": 0.08,
+    "float_amount": 438.0,
+    "existing_holder_ratio": 56.16,
     "broker": "한국투자증권",
     "brokers": [
       "한국투자증권",
@@ -153,25 +153,6 @@
     "no": "2341"
   },
   {
-    "name": "이나인페이",
-    "market": "코스닥",
-    "sub_start": "2026-12-16",
-    "sub_end": "2026-12-17",
-    "listing_date": null,
-    "band_low": 7500,
-    "band_high": 10500,
-    "final_price": null,
-    "inst_competition": null,
-    "lockup_ratio": null,
-    "float_amount": null,
-    "existing_holder_ratio": null,
-    "broker": "한국투자증권",
-    "brokers": [
-      "한국투자증권"
-    ],
-    "no": "2361"
-  },
-  {
     "name": "피지티",
     "market": "코스닥",
     "sub_start": "2026-12-17",
@@ -229,6 +210,25 @@
       "대신증권"
     ],
     "no": "2360"
+  },
+  {
+    "name": "이나인페이",
+    "market": "코스닥",
+    "sub_start": "2027-01-19",
+    "sub_end": "2027-01-20",
+    "listing_date": null,
+    "band_low": 7500,
+    "band_high": 10500,
+    "final_price": null,
+    "inst_competition": null,
+    "lockup_ratio": null,
+    "float_amount": null,
+    "existing_holder_ratio": null,
+    "broker": "한국투자증권",
+    "brokers": [
+      "한국투자증권"
+    ],
+    "no": "2361"
   },
   {
     "name": "씨아이에스케미칼",
