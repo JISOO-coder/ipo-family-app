@@ -1,5 +1,28 @@
 [
   {
+    "no": "2356",
+    "name": "데스틴파워",
+    "market": "코스닥",
+    "sub_start": "2026-12-11",
+    "sub_end": "2026-12-14",
+    "listing_date": "2026-12-22",
+    "band_low": 8000,
+    "band_high": 11000,
+    "final_price": 6000,
+    "inst_competition": 217.02,
+    "lockup_ratio": 1.85,
+    "float_amount": 350.5,
+    "existing_holder_ratio": 65.76,
+    "broker": "한국투자증권",
+    "brokers": [
+      "한국투자증권"
+    ],
+    "passed": false,
+    "grade": 0,
+    "reason": "기존주주 물량 50% 이상",
+    "judged_at": "2026-12-10"
+  },
+  {
     "no": "2353",
     "name": "인터엑스",
     "market": "코스닥",
