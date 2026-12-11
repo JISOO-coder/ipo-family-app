@@ -115,25 +115,6 @@
     "no": "2362"
   },
   {
-    "name": "KTE",
-    "market": "코스닥",
-    "sub_start": "2026-12-14",
-    "sub_end": "2026-12-15",
-    "listing_date": null,
-    "band_low": 19000,
-    "band_high": 23000,
-    "final_price": null,
-    "inst_competition": null,
-    "lockup_ratio": null,
-    "float_amount": 647.7,
-    "existing_holder_ratio": 0.0,
-    "broker": "NH투자증권",
-    "brokers": [
-      "NH투자증권"
-    ],
-    "no": "2355"
-  },
-  {
     "name": "제논",
     "market": "코스닥",
     "sub_start": "2026-12-14",
