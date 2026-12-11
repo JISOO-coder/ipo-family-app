@@ -113,7 +113,12 @@
     "passed": false,
     "grade": 0,
     "reason": "기존주주 물량 50% 이상",
-    "judged_at": "2026-12-11"
+    "judged_at": "2026-12-11",
+    "open_price": 40150,
+    "close_price": 56000,
+    "open_return": 143.3,
+    "close_return": 239.4,
+    "result_at": "2026-12-11"
   },
   {
     "no": "2357",
