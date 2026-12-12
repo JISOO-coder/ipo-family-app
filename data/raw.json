@@ -1,24 +1,5 @@
 [
   {
-    "name": "엔키화이트햇",
-    "market": "코스닥",
-    "sub_start": "2026-12-01",
-    "sub_end": "2026-12-02",
-    "listing_date": "2026-12-11",
-    "band_low": 13000,
-    "band_high": 16500,
-    "final_price": 16500,
-    "inst_competition": 933.57,
-    "lockup_ratio": 1.78,
-    "float_amount": 663.6,
-    "existing_holder_ratio": 58.15,
-    "broker": "신영증권",
-    "brokers": [
-      "신영증권"
-    ],
-    "no": "2343"
-  },
-  {
     "name": "우리투자스팩1호",
     "market": "코스닥",
     "sub_start": "2026-12-02",
