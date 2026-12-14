@@ -1,5 +1,28 @@
 [
   {
+    "no": "2362",
+    "name": "엠디에스코리아",
+    "market": "코스닥",
+    "sub_start": "2026-12-14",
+    "sub_end": "2026-12-15",
+    "listing_date": "2026-12-23",
+    "band_low": 9500,
+    "band_high": 11500,
+    "final_price": 11500,
+    "inst_competition": 879.92,
+    "lockup_ratio": 1.07,
+    "float_amount": 258.8,
+    "existing_holder_ratio": 0.0,
+    "broker": "미래에셋증권",
+    "brokers": [
+      "미래에셋증권"
+    ],
+    "passed": false,
+    "grade": 0,
+    "reason": "기준 미달",
+    "judged_at": "2026-12-14"
+  },
+  {
     "no": "2356",
     "name": "데스틴파워",
     "market": "코스닥",
@@ -20,7 +43,7 @@
     "passed": false,
     "grade": 0,
     "reason": "기존주주 물량 50% 이상",
-    "judged_at": "2026-12-13"
+    "judged_at": "2026-12-14"
   },
   {
     "no": "2353",
@@ -44,7 +67,7 @@
     "passed": false,
     "grade": 0,
     "reason": "기존주주 물량 50% 이상",
-    "judged_at": "2026-12-13"
+    "judged_at": "2026-12-14"
   },
   {
     "no": "2358",
@@ -67,7 +90,7 @@
     "passed": false,
     "grade": 0,
     "reason": "기존주주 물량 50% 이상",
-    "judged_at": "2026-12-13"
+    "judged_at": "2026-12-14"
   },
   {
     "no": "2354",
@@ -90,7 +113,7 @@
     "passed": false,
     "grade": 0,
     "reason": "기준 미달(유통물량 정보 없음)",
-    "judged_at": "2026-12-13"
+    "judged_at": "2026-12-14"
   },
   {
     "no": "2343",
