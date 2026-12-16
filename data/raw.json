@@ -135,6 +135,26 @@
     "no": "2365"
   },
   {
+    "name": "제이앤티지",
+    "market": "코스닥",
+    "sub_start": "2027-01-13",
+    "sub_end": "2027-01-14",
+    "listing_date": null,
+    "band_low": 21000,
+    "band_high": 26000,
+    "final_price": null,
+    "inst_competition": null,
+    "lockup_ratio": null,
+    "float_amount": null,
+    "existing_holder_ratio": null,
+    "broker": "대신증권",
+    "brokers": [
+      "대신증권",
+      "NH투자증권"
+    ],
+    "no": "2366"
+  },
+  {
     "name": "태석광학",
     "market": "코스닥",
     "sub_start": "2027-01-18",
