@@ -20,7 +20,7 @@
     "passed": false,
     "grade": 0,
     "reason": "기준 미달",
-    "judged_at": "2026-12-22"
+    "judged_at": "2026-12-23"
   },
   {
     "no": "2356",
@@ -43,7 +43,12 @@
     "passed": false,
     "grade": 0,
     "reason": "기존주주 물량 50% 이상",
-    "judged_at": "2026-12-22"
+    "judged_at": "2026-12-22",
+    "open_price": 17310,
+    "close_price": 8670,
+    "open_return": 188.5,
+    "close_return": 44.5,
+    "result_at": "2026-12-23"
   },
   {
     "no": "2353",
