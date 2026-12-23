@@ -20,7 +20,12 @@
     "passed": false,
     "grade": 0,
     "reason": "기준 미달",
-    "judged_at": "2026-12-23"
+    "judged_at": "2026-12-23",
+    "open_price": 23500,
+    "close_price": 14700,
+    "open_return": 104.3,
+    "close_return": 27.8,
+    "result_at": "2026-12-24"
   },
   {
     "no": "2356",
